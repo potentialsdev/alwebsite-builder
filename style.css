@@ -1,0 +1,713 @@
+/* header  */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #1a1a2b;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #00fff7;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-buttons button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #00fff7, #ff00ff);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.nav-buttons button:hover {
+  background: linear-gradient(90deg, #ff00ff, #00fff7);
+  transform: scale(1.03);
+}
+
+.nav-buttons form {
+  margin: 0;
+}
+  .dropdown-content {
+    position: relative;
+    top: 0;
+  }
+
+
+/* Hero  */
+.hero-section {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+  background: linear-gradient(135deg, #1f0036, #000000);
+  color: #fff;
+  min-height: 60vh;
+  overflow: hidden;
+}
+
+/* Gradient Pink-Purple Overlay */
+.gradient-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at center, rgba(255, 0, 255, 0.2), transparent 60%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Grid Lines (simulating vertical effect) */
+.hero-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: repeating-linear-gradient(to right,
+      rgba(255, 255, 255, 0.05) 0px,
+      rgba(255, 255, 255, 0.05) 1px,
+      transparent 20px);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.hero-content {
+  max-width: 600px;
+  z-index: 1;
+}
+
+.cta-buttons-section {
+  background: linear-gradient(135deg, #1f0036, #000000);
+  padding: 30px 60px;
+  text-align: left;
+  position: relative;
+  z-index: 1;
+}
+
+.cta-buttons {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  max-width: 600px;
+}
+
+.cta-buttons > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.cta-buttons small {
+  color: #ccc;
+  margin-top: -10px;
+  font-size: 14px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  font-weight: bold;
+  line-height: 1.2;
+  margin-top: 10px;
+}
+
+.highlight {
+  color: #ff00ff;
+}
+
+.hero-content p {
+  margin: 20px 0;
+  font-size: 16px;
+  color: #ccc;
+}
+
+.hero-button {
+  background: linear-gradient(90deg, #ff00ff, #00ffd5);
+  padding: 12px 24px;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  margin-top:20px;
+
+}
+
+.hero-button:hover {
+  opacity: 0.8;
+}
+
+.hero-image img {
+  max-width: 700px;
+  height: 520px;
+  /* animation: floatImage 3s ease-in-out infinite; */
+}
+
+/* 👇 Animation Keyframes */
+@keyframes floatImage {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* VR Cards  */
+.vr-section h1 {
+  color: #fff;
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 50px;
+  text-transform: uppercase;
+  background: linear-gradient(90deg, #ff00ff, #00ffd5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* VR Cards  */
+.vr-section {
+  background-color: #0f001e;
+  padding: 60px 0;
+  text-align: center;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.vr-card {
+  background: linear-gradient(#0f001e, #0f001e) padding-box,
+    linear-gradient(135deg, #00ffd5, #ff00ff) border-box;
+  border: 3px solid transparent;
+  border-radius: 20px;
+  padding: 10px;
+  width: 180px;
+  box-shadow: 0 0 15px rgba(255, 0, 255, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.vr-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.vr-card p {
+  color: #fff;
+  margin-top: 10px;
+  font-size: 14px;
+  font-style: italic;
+}
+
+.vr-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px rgba(0, 255, 213, 0.6);
+}
+
+/* 🎯 Center (2nd) card smaller */
+.vr-card:nth-child(2) {
+  transform: scale(0.9);
+  /* Make slightly smaller */
+}
+
+/* Metaverse Section  */
+.metaverse-section {
+  background-color: #1a062e;
+  padding: 100px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.metaverse-section h1 {
+  font-size: 36px;
+  color: #fff;
+  margin-bottom: 50px;
+  background: linear-gradient(90deg, #ff00ff, #00ffd5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.meta-images {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  margin-bottom: 40px;
+}
+
+.meta-images img {
+  width: 200px;
+  height: 260px;
+  border-radius: 30px;
+  object-fit: cover;
+  box-shadow: 0 0 25px rgba(255, 0, 255, 0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.meta-images img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 35px rgba(0, 255, 213, 0.5);
+}
+
+.meta-content {
+  max-width: 700px;
+  color: #fff;
+}
+
+.meta-content h2 {
+  font-size: 32px;
+  background: linear-gradient(90deg, #ff00ff, #00ffd5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 20px;
+}
+
+.meta-content p {
+  color: #ccc;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.meta-button {
+  padding: 12px 28px;
+  background: linear-gradient(90deg, #ff00ff, #00ffd5);
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+/* Reality Toruch  */
+.touch-section {
+  background-color: #0f001e;
+  padding: 100px 40px;
+
+  text-align: center;
+}
+
+.touch-section h1 {
+  font-size: 36px;
+  background: linear-gradient(90deg, #00ffd5, #ff00ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+}
+
+.touch {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+}
+
+.touch-left {
+  max-width: 600px;
+  color: white;
+}
+
+.touch-left h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.touch-left p {
+  color: #ccc;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.touch-button {
+  padding: 14px 32px;
+  background: linear-gradient(90deg, #ff00ff, #00ffd5);
+  border-radius: 30px;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.touch-button:hover {
+  opacity: 0.85;
+}
+
+.touch-right img {
+  width: 400px;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0, 255, 213, 0.3);
+}
+
+/* testimonala */
+.testimonial-section {
+  background-color: #1a062e;
+  padding: 100px 40px;
+  text-align: center;
+}
+
+.testimonial-section h1 {
+  font-size: 36px;
+  margin-bottom: 60px;
+  background: linear-gradient(90deg, #ff00ff, #00ffd5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-transform: uppercase;
+}
+
+.testimonial-cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.testimonial-card {
+  background: #1a0933;
+  padding: 30px 20px;
+  border-radius: 20px;
+  max-width: 300px;
+  box-shadow: 0 0 20px rgba(255, 0, 255, 0.2);
+  border: 3px solid transparent;
+  background-image: linear-gradient(#1a0933, #1a0933),
+    linear-gradient(135deg, #ff00ff, #00ffd5);
+  /* background-clip: content-box, border-box; */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 30px rgba(0, 255, 213, 0.4);
+}
+
+.testimonial-card img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  border: 3px solid #ff00ff;
+}
+
+.testimonial-card h3 {
+  color: #fff;
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.testimonial-card .title {
+  font-size: 14px;
+  color: #00ffd5;
+  margin-bottom: 15px;
+  font-style: italic;
+}
+
+.testimonial-card .quote {
+  font-size: 15px;
+  color: #ccc;
+  line-height: 1.5;
+  font-style: italic;
+}
+
+/* Newsletter  */
+/* Full background */
+.newsletter-page {
+  background-color: #0f001e;
+  min-height: 50vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+
+}
+
+/* Gradient border with round glow like image */
+.newsletter-box {
+  background: #0f001e;
+
+  border-radius: 20px;
+  text-align: center;
+  max-width: 600px;
+  width: 100%;
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 0 30px rgba(255, 0, 255, 0.2);
+
+  /* Gradient border effect */
+  border: 4px solid transparent;
+  background-image:
+    linear-gradient(#0f001e, #0f001e),
+    linear-gradient(90deg, #ff00ff, #00fff7);
+  background-origin: border-box;
+  background-clip: content-box, border-box;
+}
+
+/* Heading styles */
+.newsletter-heading {
+  color: white;
+  font-size: 24px;
+  font-weight: 600;
+  font-style: italic;
+  margin-bottom: 10px;
+  margin-top: 30px;
+
+}
+
+/* Paragraph text */
+.newsletter-text {
+  color: #ccc;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+/* Input + Button wrapper with border */
+.newsletter-input-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50px;
+  padding: 3px;
+  border: 2px solid transparent;
+  background-image: linear-gradient(90deg, #ff00ff, #00fff7);
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+  max-width: 400px;
+  margin: 0 auto;
+  overflow: hidden;
+
+  /* ✅ Add this line */
+  margin-bottom: 50px;
+}
+
+
+/* Email input */
+.newsletter-input {
+  flex: 1;
+  padding: 12px 20px;
+  border: none;
+  outline: none;
+  background: #0f001e;
+  color: white;
+  font-size: 14px;
+  border-radius: 50px 0 0 50px;
+}
+
+.newsletter-box p {
+  font-size: 15px;
+  color: #ccc;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+/* Rounded, gradient subscribe button */
+.subscribe-button {
+  padding: 12px 24px;
+  background: linear-gradient(90deg, #ff00ff, #00fff7);
+  border: none;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  border-radius: 0 50px 50px 0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.subscribe-button:hover {
+  opacity: 0.9;
+  box-shadow: 0 0 12px #00fff7;
+}
+
+/* footer  */
+.ai-footer {
+  background: linear-gradient(135deg, #1f0036, #000000);
+  color: #ccc;
+  padding: 60px 40px 0;
+  /* 👈 last value bottom padding hai - 0 kar diya */
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  /* 👈 margin remove */
+}
+
+.footer-sections {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.footer-box {
+  flex: 1 1 250px;
+  min-width: 250px;
+}
+
+.footer-title {
+  font-size: 20px;
+  margin-bottom: 18px;
+  background: linear-gradient(90deg, #00ffd5, #ff00ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.footer-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-box li {
+  margin-bottom: 12px;
+  font-size: 14px;
+  color: #ccc;
+  line-height: 1.5;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 100px;
+  font-size: 13px;
+  color: #999;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 15px;
+}
+
+
+
+@media (max-width: 1024px) {
+  .hero-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .hero-image img {
+    position: static;
+    width: 100%;
+    height: auto;
+    margin-top: 30px;
+  }
+
+  .touch-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 20px;
+  }
+
+  .touch-left,
+  .touch-right {
+    padding: 0;
+    max-width: 100%;
+  }
+
+  .image-bg-shape {
+    width: 240px;
+    height: 200px;
+  }
+
+  .image-bg-shape img {
+    width: 320px;
+    height: auto;
+  }
+
+  .metaverse-section {
+    flex-direction: column;
+    padding: 60px 20px;
+    text-align: center;
+  }
+
+  .meta-images {
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .meta-images img {
+    border-radius: 80px;
+    width: 100px;
+    height: 140px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 34px;
+  }
+
+  .touch-heading {
+    font-size: 28px;
+  }
+
+  .newsletter-input-wrapper {
+    flex-direction: column;
+    border-radius: 16px;
+  }
+
+  .newsletter-input {
+    border-radius: 16px 16px 0 0;
+    width: 100%;
+  }
+
+  .subscribe-button {
+    border-radius: 0 0 16px 16px;
+    width: 100%;
+  }
+
+  .vr-card {
+    width: 90%;
+  }
+
+  .footer-sections {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-box {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .header {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .logo {
+    margin-bottom: 10px;
+  }
+
+  .nav {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}
